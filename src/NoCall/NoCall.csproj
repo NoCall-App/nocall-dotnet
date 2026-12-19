@@ -12,6 +12,7 @@
     <Description>.NET client for the NoCall API: phone number lookup, spam call and SMS scam checks.</Description>
     <PackageProjectUrl>https://nocall.io</PackageProjectUrl>
     <RepositoryUrl>https://github.com/NoCall-App/nocall-dotnet</RepositoryUrl>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageReadmeFile>README.md</PackageReadmeFile>
   </PropertyGroup>
   <ItemGroup>

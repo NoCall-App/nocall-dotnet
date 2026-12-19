@@ -65,4 +65,6 @@ Change the timeout, the retries or the address with `new NoCallClient(apiKey, ba
 - OpenAPI: [api.nocall.io/v2/openapi.json](https://api.nocall.io/v2/openapi.json)
 - Support: [support@nocall.io](mailto:support@nocall.io)
 
-© Byteguard Sociedad Limitada
+## License
+
+[MIT](LICENSE) © Byteguard Sociedad Limitada
