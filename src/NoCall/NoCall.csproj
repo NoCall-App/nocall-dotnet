@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <NoWarn>CS1591</NoWarn>
+    <PackageId>NoCall</PackageId>
+    <Version>0.1.0</Version>
+    <Authors>NoCall</Authors>
+    <Description>.NET client for the NoCall API: phone number lookup, spam call and SMS scam checks.</Description>
+    <PackageProjectUrl>https://nocall.io</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/NoCall-App/nocall-dotnet</RepositoryUrl>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Include="../../README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+</Project>
